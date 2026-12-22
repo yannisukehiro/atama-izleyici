@@ -9,6 +9,7 @@
  "Kariyer Kapısı - İşe Alım": {
   "seen": [
    "Sıkça Sorulan Sorular||https://kariyerkapisi.gov.tr/sss",
+   "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=AFDFC8B42042876A0B8C26647739D81C70435C74E08BE8E2D744674F214AEE194179E285BCE88096457AD55B6E7F0136148651010B6C6F609C8F278591EA4D81&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=random_value&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "Şu an aktif bir ilan bulunmamaktadır.||"
   ],
@@ -16,6 +17,6 @@
  },
  "Yerel Yönetimler (ÇŞB)": {
   "seen": [],
-  "fails": 159
+  "fails": 160
  }
 }
