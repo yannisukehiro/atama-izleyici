@@ -4,11 +4,12 @@
    "Geographic Restriction Error 403 - Access Denied Access from your region is not permitted. This restriction is enforced by the website administrator based on geographic location policies. If you believe this is an error, please contact the site administrator. Powered by altosec.com||",
    "altosec.com||https://altosec.com/"
   ],
-  "fails": 1
+  "fails": 0
  },
  "Kariyer Kapısı - İşe Alım": {
   "seen": [
    "Sıkça Sorulan Sorular||https://kariyerkapisi.gov.tr/sss",
+   "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=3DBED94401980DD4ED0DB88C4319F1EFE6F34B030611B0851DAED2DCB05DC41D7DD3FD1C4FC41EA089C050397FE423E0C44B4DD1B7457C3E95089602558FFDA3&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=974BC11934BEA0418FD3BFC89B410D85A537EACC305330E989F7C22475AE3FDE149A8147935DCF975228228097113B687365DE96B39CD19573B26842D8C5BDE4&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=AFDFC8B42042876A0B8C26647739D81C70435C74E08BE8E2D744674F214AEE194179E285BCE88096457AD55B6E7F0136148651010B6C6F609C8F278591EA4D81&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=DD4B9D9839502E1B1F631551631D3DD42342BC2126363222B1BA5E26C6EFE1A194D6E7B923FDB45BFCFD3224E1051B3CBB33E6AF8CE454E01DE43205D854B0DC&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
@@ -19,6 +20,6 @@
  },
  "Yerel Yönetimler (ÇŞB)": {
   "seen": [],
-  "fails": 162
+  "fails": 163
  }
 }
