@@ -9,6 +9,7 @@
  "Kariyer Kapısı - İşe Alım": {
   "seen": [
    "Sıkça Sorulan Sorular||https://kariyerkapisi.gov.tr/sss",
+   "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=2135BFB487634DBC59568353FEE6A1237D7984185514F3787FF55186493C46920BC7CBE81E17154425B010BE9C025E2BBDEEB15EB9CFD4B174D53524BBD8AB38&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=3D9A3EA917995075C6DEE9489A6C1692AFD755FA9570A0304C97C562C5D2710AEE56213FE2239CD333E71635C8A96213F8A5EA74B343DD0363398D56A32ECB30&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=3DBED94401980DD4ED0DB88C4319F1EFE6F34B030611B0851DAED2DCB05DC41D7DD3FD1C4FC41EA089C050397FE423E0C44B4DD1B7457C3E95089602558FFDA3&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=3F3560DE4337BA742D8F0E3DD4E165A46F757EC7AAFDF0C0098286F31031A092497E060E2D9F12A362D7E5B36378700B2DCEAFDF39D95D5049A4C27E6C8B6433&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
@@ -26,6 +27,6 @@
  },
  "Yerel Yönetimler (ÇŞB)": {
   "seen": [],
-  "fails": 169
+  "fails": 170
  }
 }
