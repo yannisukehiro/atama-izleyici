@@ -24,10 +24,10 @@
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=random_value&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "Şu an aktif bir ilan bulunmamaktadır.||"
   ],
-  "fails": 0
+  "fails": 1
  },
  "Yerel Yönetimler (ÇŞB)": {
   "seen": [],
-  "fails": 171
+  "fails": 172
  }
 }
