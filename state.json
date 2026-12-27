@@ -16,6 +16,7 @@
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=3D9A3EA917995075C6DEE9489A6C1692AFD755FA9570A0304C97C562C5D2710AEE56213FE2239CD333E71635C8A96213F8A5EA74B343DD0363398D56A32ECB30&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=3DBED94401980DD4ED0DB88C4319F1EFE6F34B030611B0851DAED2DCB05DC41D7DD3FD1C4FC41EA089C050397FE423E0C44B4DD1B7457C3E95089602558FFDA3&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=3F3560DE4337BA742D8F0E3DD4E165A46F757EC7AAFDF0C0098286F31031A092497E060E2D9F12A362D7E5B36378700B2DCEAFDF39D95D5049A4C27E6C8B6433&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
+   "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=4A471B814100B70C3E813CAE62BB37FC9023E01C92C7FD52A813FAC7E42770D9413E6ED7B3C93448774C12ADE217AAED62A4874A3C0A7973097566ADCECDC9CB&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=605697BA52D771865199930407BD4BC89A017DED4B8017E5AC3FA1ECA772B4313D1DB084151DE56E9E292019F42A2FBF2FE293756AE60F6A0403630D6156AD5F&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=6CF7FE77585999CF6056BBD39C4048ED5CBD3B349AA4DEB736F0ADF57D45F85CFE471549236F569DD07ADA5C30EFC04C3AD63401D3D525587FD17844F742D1CD&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=87C2BAFB582C8E4638CE11BE2FC73470F1C331FEBA62CB3B4DDE59A0408491C206AA83E7060D6D857D905C7032C3C0B94DA890C8BBB671FC5804D9490AD55D51&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
@@ -34,6 +35,6 @@
  },
  "Yerel Yönetimler (ÇŞB)": {
   "seen": [],
-  "fails": 178
+  "fails": 179
  }
 }
