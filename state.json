@@ -10,6 +10,7 @@
   "seen": [
    "Sıkça Sorulan Sorular||https://kariyerkapisi.gov.tr/sss",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=0FF0FCC74B58E238F8268317AF5ABF6D6AAD261DE9F2C9BAD2F451DF99AB74A70BAC97AC9E988E924860BD7E5C1FB731EB187C8B3948D69E40A46806B8E368D6&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
+   "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=1432B46C3785DD8915FC2CC0E459E85D7EAF713118142D5307F23B0D2E033DB0124299EF30809D39134F3889DFDA9DA2D94330A00F70DEB789C67F04244B5EB0&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=166AC68DF66FAE7F927310204C29EE317CA5979EA11B6474E2E13E6C4ADB8AF951C2B355B2524E74A09C692EE2259F06367B8A2C61207EB30D9DB4A7ED00A19F&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=2135BFB487634DBC59568353FEE6A1237D7984185514F3787FF55186493C46920BC7CBE81E17154425B010BE9C025E2BBDEEB15EB9CFD4B174D53524BBD8AB38&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
    "e-Devlet ile Giriş||https://giris.turkiye.gov.tr/OAuth2AuthorizationServer/AuthorizationController?response_type=code&client_id=887456ea-c32d-446f-8b10-6167e55eaf36&state=28C362B9577A762EF7D2346BC62E65C7B40826EDB664A2670A7FCC06B172BE2173523ACFF329D29D6195239A649488EDCBA40FCBBFB5323DF7E311FB44A7F2FA&scope=Kimlik-Dogrula&redirect_uri=https://kariyerkapisi.gov.tr/elogin",
@@ -42,6 +43,6 @@
  },
  "Yerel Yönetimler (ÇŞB)": {
   "seen": [],
-  "fails": 186
+  "fails": 187
  }
 }
